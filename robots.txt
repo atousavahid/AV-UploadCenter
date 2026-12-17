@@ -1,0 +1,14 @@
+User-agent: *
+Allow: /
+Allow: /index.php
+Disallow: /preview.php
+Disallow: /group.php
+Disallow: /download.php
+Disallow: /api/
+Disallow: /includes/
+Disallow: /storage/
+Disallow: /data/
+Disallow: /cron/
+Disallow: /admin/
+
+Sitemap: /sitemap.xml
